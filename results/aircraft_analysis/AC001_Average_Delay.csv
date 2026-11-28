@@ -1,0 +1,4 @@
+aircraft_type,number_of_delayed_flights,average_delay_minutes,minimum_delay,maximum_delay
+Airbus A320,426429,15.5,1,30
+Boeing 737,426386,15.5,1,30
+Boeing 777,425939,15.5,1,30

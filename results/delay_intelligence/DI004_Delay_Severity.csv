@@ -1,0 +1,4 @@
+severity_category,flight_count,percentage_of_delayed_flights
+Minor Delay,426302,33.34
+Moderate Delay,426130,33.32
+Severe Delay,426322,33.34

@@ -1,0 +1,6 @@
+origin_airport,number_of_delayed_flights,average_delay_minutes,minimum_delay,maximum_delay
+JFK,255750,15.49,1,30
+ATL,256064,15.5,1,30
+DFW,255112,15.5,1,30
+LAX,255716,15.5,1,30
+ORD,256112,15.51,1,30

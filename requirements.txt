@@ -1,0 +1,17 @@
+# Flight Delay Intelligence System - Python Dependencies
+
+# Data Processing
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+plotly
+
+# Jupyter Notebooks
+jupyter
+
+# Excel File Support
+openpyxl
+
+# Note: sqlite3 is part of Python standard library and does not need installation

@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files, API keys and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials*.json
+*_secret*
+*apikey*
+*api_key*
+
+# Large data files (GitHub rejects files over 100 MB; keep repo files under 50 MB)
+# Raw/processed CSVs are ~250-280 MB and the SQLite DB is ~270 MB.
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.zip
+*.gz
+
+# Power BI files (often large)
+*.pbix
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/

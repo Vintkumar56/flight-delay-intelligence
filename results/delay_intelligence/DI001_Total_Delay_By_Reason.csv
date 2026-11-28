@@ -1,0 +1,4 @@
+delay_reason,number_of_delayed_flights,total_delay_minutes,average_delay_minutes
+Air Traffic Control,426488,6610784,15.5
+Maintenance,426168,6606547,15.5
+Weather,426098,6601363,15.49

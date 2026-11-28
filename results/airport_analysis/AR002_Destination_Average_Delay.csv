@@ -1,0 +1,6 @@
+destination_airport,number_of_delayed_flights,average_delay_minutes,minimum_delay,maximum_delay
+JFK,255551,15.48,1,30
+SEA,255459,15.49,1,30
+MIA,256532,15.5,1,30
+BOS,255590,15.51,1,30
+SFO,255622,15.51,1,30

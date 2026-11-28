@@ -1,0 +1,5 @@
+Airline,total_flights,early_arrival_count,early_arrival_percentage
+American Airlines,437124,106755,24.42
+Southwest,437721,106761,24.39
+United,436102,106273,24.37
+Delta,436680,106360,24.36

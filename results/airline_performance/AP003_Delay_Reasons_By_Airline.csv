@@ -1,0 +1,13 @@
+airline,delay_reason,number_of_delayed_flights,percentage_within_airline
+American Airlines,Maintenance,106893,33.45
+American Airlines,Air Traffic Control,106334,33.28
+American Airlines,Weather,106318,33.27
+Delta,Weather,106605,33.35
+Delta,Maintenance,106546,33.33
+Delta,Air Traffic Control,106507,33.32
+Southwest,Air Traffic Control,107427,33.54
+Southwest,Weather,106765,33.33
+Southwest,Maintenance,106114,33.13
+United,Maintenance,106615,33.4
+United,Weather,106410,33.33
+United,Air Traffic Control,106220,33.27

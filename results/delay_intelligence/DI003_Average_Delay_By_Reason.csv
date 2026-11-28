@@ -1,0 +1,4 @@
+delay_reason,average_delay_minutes,minimum_delay,maximum_delay
+Maintenance,15.5,1,30
+Air Traffic Control,15.5,1,30
+Weather,15.49,1,30
